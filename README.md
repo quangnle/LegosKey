@@ -33,3 +33,7 @@ Khi cập nhật, hãy thoát app và xoá bản cũ trong Applications trước
 - `Sources/Engine.swift`: xử lý tiếng Việt, không phụ thuộc giao diện macOS
 - `Sources/main.swift`: bắt phím, gửi chữ, menu
 - `Tests/main.swift`: test, gồm cả gõ sai và xoá ngẫu nhiên (`build.sh` tự chạy)
+
+## Giấy phép
+
+[MIT](LICENSE)
